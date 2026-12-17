@@ -1,0 +1,18 @@
+{
+  "name": "ai-object-remover",
+  "displayName": "AI Object Remover - Plan clean inpainting masks and context-aware prompts to remove unwanted objects or text | Xóa vật thể thừa, chữ dính trên ảnh và tái tạo vùng nền tự nhiên bằng inpainting",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-object-remover",
+  "homepage": "https://github.com/vbc-official/ai-object-remover",
+  "description": "Plan clean inpainting masks and context-aware prompts to remove unwanted objects or text. Xóa vật thể thừa, chữ dính trên ảnh và tái tạo vùng nền tự nhiên bằng inpainting. Target: Photographers, Sellers / Nhiếp ảnh, Người bán hàng.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "EN: Activate when a user wants to remove photobombers, power lines, price tags, watermarks, dust, or background clutter from photos",
+    "EN: Activate when an AI inpainting tool leaves blurry patches, ghost outlines, or mismatched textures after object removal",
+    "VI: Kích hoạt khi người dùng muốn xóa người lạ, dây điện, nhãn giá, chữ dính trên ảnh sản phẩm hoặc rác nền"
+  ]
+}
