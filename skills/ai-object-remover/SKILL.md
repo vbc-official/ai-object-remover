@@ -1,14 +1,7 @@
 ---
 name: ai-object-remover
-description: "Plan clean inpainting masks and context-aware prompts to remove unwanted objects or text. / Xóa vật thể thừa, chữ dính trên ảnh và tái tạo vùng nền tự nhiên bằng inpainting."
-metadata:
-  title: "AI Object Remover"
-  group: "Global Bilingual"
-  target_users: "Photographers, Sellers / Nhiếp ảnh, Người bán hàng"
-  menu_categories:
-    - "Design"
-    - "E-commerce"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Object Remover: Plan clean inpainting masks and context-aware prompts to remove unwanted objects or text. / Xóa vật thể thừa, chữ dính trên ảnh và tái tạo vùng nền tự nhiên bằng inpainting.
 ---
 
 # AI Object Remover

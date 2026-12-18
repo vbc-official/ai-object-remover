@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-object-remover",
-  "homepage": "https://github.com/vbc-official/ai-object-remover",
+  "homepage": "https://github.com/vbc-official",
   "description": "Plan clean inpainting masks and context-aware prompts to remove unwanted objects or text. Xóa vật thể thừa, chữ dính trên ảnh và tái tạo vùng nền tự nhiên bằng inpainting. Target: Photographers, Sellers / Nhiếp ảnh, Người bán hàng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
